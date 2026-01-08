@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+.x {
+    margin-top: 80px;
+}
+
+.y {
+    width: 200px;
+    height: 200px;
+}
+
+/* 
+#my_img {
+    filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+} */
+.my_img {
+    opacity: 0.4;
+    filter: grayscale(100%);
+}
